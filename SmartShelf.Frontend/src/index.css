@@ -1,0 +1,8 @@
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f4f6f8; /* Kurumsal bir dashboard için şık bir arka plan rengi */
+  font-family: 'Roboto', sans-serif;
+}
